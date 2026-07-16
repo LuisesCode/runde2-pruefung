@@ -77,6 +77,12 @@ export function DiagramCard({
       <div className="merksatz">
         <b>Merksatz:</b> {diagram.merksatz}
       </div>
+
+      {diagram.examTip && (
+        <div className="exam-tip">
+          <b>Prüfungs-Tipp:</b> {diagram.examTip}
+        </div>
+      )}
     </section>
   )
 }

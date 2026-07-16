@@ -17,20 +17,21 @@ export const chapter5: Chapter = {
       id: 'd17',
       number: 17,
       title: 'Aufbauorganisation',
-      subtitle: 'Modibasiert statt funktional, mit Cross-Training als Flexibilitätspuffer.',
+      subtitle: 'Modibasiert (Mo–Mi/Do–So) UND funktional (Bar-Service/Community-Host) — flach &amp; agil.',
       bullets: [
-        'Modibasiert (Mo–Mi / Do–So) statt funktional organisiert',
-        'Inhaberteam strategisch, Schichtleitungen operativ entscheidungsbefugt',
+        'Modibasiert (Mo–Mi / Do–So) als erste Ebene, funktional (Bar-Service / Community-Host) als zweite',
+        'Inhaberteam (Geschäftsführung) strategisch, Schichtleitung rotierend operativ entscheidungsbefugt',
+        'Wenige Hierarchieebenen + Team-Chat-Tool → schnelle Reaktion auf Kundenwünsche (VUCA)',
         'Cross-Training als Flexibilitätspuffer bei Personalausfällen',
-        'Merksatz: Zwei Segment-Einheiten, ein Frühwarnsystem',
+        'Merksatz: Zwei Segment-Einheiten, je zwei Funktionsrollen, ein Frühwarnsystem',
       ],
       exam: [
-        'Unsere Aufbauorganisation ist bewusst modibasiert statt funktional gegliedert, weil sich Marktveränderungen meist zuerst in einem der beiden Kundensegmente zeigen.',
-        'Das Cross-Training zwischen den Teams dient als struktureller Flexibilitätspuffer, der direkt auf das in der Risikoanalyse identifizierte Personalrisiko reagiert.',
+        'Unsere Aufbauorganisation kombiniert zwei Dimensionen: modibasiert nach Mo–Mi/Do–So, weil sich Marktveränderungen zuerst in einem Kundensegment zeigen, und funktional nach Bar-Service/Community-Host, weil Getränkeservice und Spielleitung unterschiedliche Fähigkeiten verlangen.',
+        'Die flache, agile Struktur mit rotierender Schichtleitung und Team-Chat-Tool ermöglicht schnelle Reaktionen auf Kundenwünsche und Marktveränderungen — wichtig in einem VUCA-Umfeld mit hoher Nachahmungsgefahr.',
       ],
       explain:
-        'Bewusst modibasiert statt funktional (Bar/Service/Technik getrennt) organisiert — Marktveränderungen zeigen sich zuerst in einem Segment, die Struktur erlaubt gezieltes Nachsteuern genau dort.',
-      merksatz: 'Zwei Segment-Einheiten, ein Frühwarnsystem, ein Flexibilitätspuffer (Cross-Training).',
+        'Modibasiert (Mo–Mi/Do–So) organisiert, weil sich Marktveränderungen zuerst in einem Segment zeigen; funktional (Bar-Service/Community-Host) organisiert, weil Getränkeservice und Spielleitung/Turniermoderation unterschiedliche Kompetenzen brauchen. Cross-Training zwischen den Rollen bleibt der Flexibilitätspuffer bei Ausfällen.',
+      merksatz: 'Zwei Segment-Einheiten (Mo–Mi/Do–So), je nach Bedarf zwei Funktionsrollen (Bar-Service/Community-Host) — ein Frühwarnsystem, ein Flexibilitätspuffer (Cross-Training).',
       svg: `<svg viewBox="0 0 700 480" xmlns="http://www.w3.org/2000/svg">
     <defs>
       <marker id="arrDown4" markerWidth="10" markerHeight="10" refX="5" refY="1" orient="auto">
@@ -43,33 +44,41 @@ export const chapter5: Chapter = {
         <path d="M9,0 L0,4.5 L9,9 z" fill="#4ade80"/>
       </marker>
     </defs>
-    <rect x="200" y="15" width="300" height="75" rx="10" fill="#241a30" stroke="#a78bfa" stroke-width="2"/>
-    <text x="350" y="40" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#a78bfa">INHABERTEAM</text>
-    <text x="350" y="58" text-anchor="middle" font-size="10.5" fill="#eceef5">Strategie · Investitionen (4-Augen) ·</text>
-    <text x="350" y="74" text-anchor="middle" font-size="10.5" fill="#eceef5">Compliance-Gesamtverantwortung</text>
+    <rect x="200" y="10" width="300" height="65" rx="10" fill="#241a30" stroke="#a78bfa" stroke-width="2"/>
+    <text x="350" y="32" text-anchor="middle" font-size="12" font-weight="bold" fill="#a78bfa">GESCHÄFTSFÜHRUNG (INHABERTEAM)</text>
+    <text x="350" y="50" text-anchor="middle" font-size="10" fill="#eceef5">Strategie · Investitionen (4-Augen) ·</text>
+    <text x="350" y="64" text-anchor="middle" font-size="10" fill="#eceef5">Compliance-Gesamtverantwortung</text>
 
-    <line x1="280" y1="90" x2="190" y2="140" stroke="#5a6079" stroke-width="1.5" marker-end="url(#arrDown4)"/>
-    <line x1="420" y1="90" x2="510" y2="140" stroke="#5a6079" stroke-width="1.5" marker-end="url(#arrDown4)"/>
+    <line x1="280" y1="75" x2="190" y2="118" stroke="#5a6079" stroke-width="1.5" marker-end="url(#arrDown4)"/>
+    <line x1="420" y1="75" x2="510" y2="118" stroke="#5a6079" stroke-width="1.5" marker-end="url(#arrDown4)"/>
 
-    <rect x="60" y="140" width="260" height="65" rx="10" fill="#122a2b" stroke="#34d3c4" stroke-width="2"/>
-    <text x="190" y="167" text-anchor="middle" font-size="12" font-weight="bold" fill="#34d3c4">Schichtleitung Mo–Mi</text>
-    <text x="190" y="184" text-anchor="middle" font-size="10" fill="#eceef5">operative Entscheidungsbefugnis</text>
+    <rect x="60" y="120" width="260" height="48" rx="10" fill="#122a2b" stroke="#34d3c4" stroke-width="2"/>
+    <text x="190" y="140" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#34d3c4">Schichtleitung Mo–Mi (rotierend)</text>
+    <text x="190" y="157" text-anchor="middle" font-size="9.5" fill="#eceef5">operative Entscheidungsbefugnis</text>
 
-    <rect x="380" y="140" width="260" height="65" rx="10" fill="#3a2a12" stroke="#ffb020" stroke-width="2"/>
-    <text x="510" y="167" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffb020">Schichtleitung Do–So</text>
-    <text x="510" y="184" text-anchor="middle" font-size="10" fill="#eceef5">operative Entscheidungsbefugnis</text>
+    <rect x="380" y="120" width="260" height="48" rx="10" fill="#3a2a12" stroke="#ffb020" stroke-width="2"/>
+    <text x="510" y="140" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffb020">Schichtleitung Do–So (rotierend)</text>
+    <text x="510" y="157" text-anchor="middle" font-size="9.5" fill="#eceef5">operative Entscheidungsbefugnis</text>
 
-    <line x1="190" y1="205" x2="190" y2="245" stroke="#5a6079" stroke-width="1.5" marker-end="url(#arrDown4)"/>
-    <line x1="510" y1="205" x2="510" y2="245" stroke="#5a6079" stroke-width="1.5" marker-end="url(#arrDown4)"/>
+    <line x1="190" y1="168" x2="190" y2="200" stroke="#5a6079" stroke-width="1.5" marker-end="url(#arrDown4)"/>
+    <line x1="450" y1="168" x2="450" y2="200" stroke="#5a6079" stroke-width="1.5" marker-end="url(#arrDown4)"/>
+    <line x1="570" y1="168" x2="570" y2="200" stroke="#5a6079" stroke-width="1.5" marker-end="url(#arrDown4)"/>
 
-    <rect x="60" y="245" width="260" height="60" rx="10" fill="#1b1e2b" stroke="#2c3146" stroke-width="1.5"/>
-    <text x="190" y="280" text-anchor="middle" font-size="11.5" fill="#eceef5">Team Mo–Mi (Service)</text>
+    <rect x="60" y="202" width="260" height="88" rx="10" fill="#1b1e2b" stroke="#2c3146" stroke-width="1.5"/>
+    <text x="190" y="238" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#eceef5">Bar-Service</text>
+    <text x="190" y="256" text-anchor="middle" font-size="10" fill="#9aa0b4">Getränke, Theke, Abrechnung</text>
+    <text x="190" y="272" text-anchor="middle" font-size="10" fill="#9aa0b4">(Mo–Mi Kernrolle)</text>
 
-    <rect x="380" y="245" width="260" height="60" rx="10" fill="#1b1e2b" stroke="#2c3146" stroke-width="1.5"/>
-    <text x="510" y="280" text-anchor="middle" font-size="11.5" fill="#eceef5">Team Do–So (Service + Moderation)</text>
+    <rect x="380" y="202" width="260" height="40" rx="10" fill="#1b1e2b" stroke="#2c3146" stroke-width="1.5"/>
+    <text x="510" y="226" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#eceef5">Bar-Service</text>
+    <text x="510" y="238" text-anchor="middle" font-size="9" fill="#9aa0b4">Getränke, Theke, Abrechnung</text>
 
-    <line x1="320" y1="275" x2="380" y2="275" stroke="#4ade80" stroke-width="2" marker-end="url(#arrLR)" marker-start="url(#arrRL)"/>
-    <text x="350" y="325" text-anchor="middle" font-size="10.5" fill="#4ade80">Cross-Training / Flexibilitätspuffer bei Ausfällen</text>
+    <rect x="380" y="250" width="260" height="40" rx="10" fill="#1b1e2b" stroke="#2c3146" stroke-width="1.5"/>
+    <text x="510" y="266" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#eceef5">Community-Host / Spielleitung</text>
+    <text x="510" y="280" text-anchor="middle" font-size="9" fill="#9aa0b4">Spielerklärung, Turniere, Events</text>
+
+    <line x1="320" y1="245" x2="380" y2="222" stroke="#4ade80" stroke-width="2" marker-end="url(#arrLR)" marker-start="url(#arrRL)"/>
+    <text x="350" y="308" text-anchor="middle" font-size="10.5" fill="#4ade80">Cross-Training / Flexibilitätspuffer bei Ausfällen</text>
 
     <rect x="20" y="360" width="660" height="60" rx="8" fill="#1b1e2b" stroke="#2c3146" stroke-dasharray="4 3"/>
     <text x="350" y="385" text-anchor="middle" font-size="11" fill="#9aa0b4">Wöchentliche Feedbackrunden = bidirektionales Frühwarnsystem</text>
@@ -138,6 +147,7 @@ export const chapter5: Chapter = {
       subtitle: 'Ablauforganisation — vereinfachtes Flussdiagramm.',
       bullets: [
         'Slot-Buchung → automatische Bestätigung + Hardware-Kopplung → Check-in → Nutzung → Erinnerung → Freigabe',
+        'Spielzone deckt sowohl Brettspiel-Tische als auch Gaming-Stationen ab',
         'Bestätigung koppelt gleichzeitig die Energiesteuerung (Kapitel 3)',
         'Do–So-Team bestätigt den Check-in vor Ort',
         'Merksatz: Reservierung ist Kundenprozess UND Energiesteuerung zugleich',
@@ -154,7 +164,7 @@ export const chapter5: Chapter = {
     <rect x="15" y="20" width="210" height="110" rx="10" fill="#122a2b" stroke="#34d3c4" stroke-width="2"/>
     <text x="120" y="48" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#34d3c4">1. SLOT-BUCHUNG</text>
     <text x="120" y="70" text-anchor="middle" font-size="10" fill="#eceef5">Online oder vor Ort,</text>
-    <text x="120" y="86" text-anchor="middle" font-size="10" fill="#eceef5">Spielzone wählen</text>
+    <text x="120" y="86" text-anchor="middle" font-size="10" fill="#eceef5">Brettspiel-Tisch oder Gaming-Station</text>
     <line x1="225" y1="75" x2="255" y2="75" stroke="#5a6079" stroke-width="2" marker-end="url(#afR)"/>
 
     <rect x="255" y="20" width="210" height="110" rx="10" fill="#3a2a12" stroke="#ffb020" stroke-width="2"/>
@@ -194,13 +204,14 @@ export const chapter5: Chapter = {
       subtitle: 'Ablauforganisation — Playbook aus Kapitel 3 operationalisiert.',
       bullets: [
         'Anmeldung → Check-in → automatisierte Bracket-Erstellung → Durchführung → Siegerehrung → Feedback/Doku',
-        'Bracket-Erstellung folgt dem Playbook aus Kapitel 3',
+        'Gilt für Brettspiel- UND Gaming-Turniere gleichermaßen',
+        'Rechtlich abgesichert: Skill-Games-Regel + Sachpreise/Gutscheine statt Bargeld (kein Glücksspielrecht)',
         'Feedback fließt in die nächste Playbook-Iteration',
         'Merksatz: Sichtbar gemachtes Playbook – jedes Turnier verbessert das nächste',
       ],
       exam: [
-        'Der Turnierablauf macht unser Playbook aus dem Qualitätsmanagement-Kapitel Schritt für Schritt sichtbar und operationalisiert damit die dort geforderte Prozessstandardisierung.',
-        'Durch die Feedback- und Dokumentationsphase am Ende jedes Turniers verbessert sich das Playbook kontinuierlich, statt bei jeder Veranstaltung neu improvisiert zu werden.',
+        'Der Turnierablauf macht unser Playbook aus dem Qualitätsmanagement-Kapitel Schritt für Schritt sichtbar und gilt gleichermaßen für Brettspiel- und Gaming-Turniere.',
+        'Rechtlich sind alle Turniere als Skill Games mit Sachpreisen statt Bargeld ausgelegt, wodurch das Glücksspielrecht nicht greift — das haben wir bereits im Risikoregister als abgesichertes Risiko eingeordnet.',
       ],
       explain:
         'Schritt 6 schließt den Kreis zu Kapitel 3 — jedes Turnier verbessert das Playbook für das nächste, statt jedes Mal neu zu improvisieren.',
@@ -241,6 +252,8 @@ export const chapter5: Chapter = {
     <text x="120" y="228" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#4ade80">6. FEEDBACK &amp; DOKU</text>
     <text x="120" y="250" text-anchor="middle" font-size="10" fill="#eceef5">Fließt in nächste</text>
     <text x="120" y="266" text-anchor="middle" font-size="10" fill="#eceef5">Playbook-Iteration (PDCA)</text>
+
+    <text x="360" y="325" text-anchor="middle" font-size="10.5" fill="#9aa0b4">Gilt für Brettspiel- UND Gaming-Turniere · Sachpreise/Gutscheine statt Bargeld = kein Glücksspielrecht</text>
   </svg>`,
     },
   ],

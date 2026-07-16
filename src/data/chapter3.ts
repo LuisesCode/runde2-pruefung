@@ -14,17 +14,18 @@ export const chapter3: Chapter = {
       subtitle: 'Prozessoptimierungen aus Kapitel 2 werden durch PDCA erst betriebssicher.',
       bullets: [
         'Plan: getrennte Qualitätsstandards je Modus',
-        'Do: die drei Prozessoptimierungen im Betrieb verankert',
-        'Check/Act: Feedbackrunden, BSC-Auswertung, Nachschärfung',
+        'Do: die Prozessoptimierungen (QR, Reservierung, Playbooks) im Betrieb verankert',
+        'Check: kurze Sterne-Bewertung über QR-App nach jedem Besuch',
+        'Bei Qualitätsproblemen: Ursachenanalyse per Ishikawa-Diagramm statt Ad-hoc-Reaktion',
         'Merksatz: Kein ISO-Zertifikat, sondern ein schlanker, wiederkehrender Kreislauf',
       ],
       exam: [
         'Unser Qualitätsmanagement folgt bewusst keinem vollständigen ISO-Zertifizierungssystem, sondern einem schlanken PDCA-Zyklus, der zur Größe unseres Betriebs passt.',
-        'Dadurch werden unsere drei Prozessoptimierungen nicht nur einmalig eingeführt, sondern kontinuierlich überprüft und nachgesteuert.',
+        'Der Feedback-Loop läuft über eine kurze Sterne-Bewertung in der QR-App nach jedem Besuch; treten wiederkehrende Qualitätsprobleme auf, nutzen wir ein Ishikawa-Diagramm zur strukturierten Ursachenanalyse statt einzelne Symptome zu beheben.',
       ],
       explain:
-        'Der PDCA-Zyklus macht die drei Prozessoptimierungen aus Kapitel 2 erst zu echten Qualitätssicherungsinstrumenten — ohne Check/Act blieben sie einmalige technische Lösungen ohne Nachsteuerung.',
-      merksatz: 'Kein ISO-Zertifikat, sondern ein schlanker, wiederkehrender Plan–Do–Check–Act-Kreislauf.',
+        'Der PDCA-Zyklus macht die Prozessoptimierungen aus Kapitel 2 erst zu echten Qualitätssicherungsinstrumenten — ohne Check/Act blieben sie einmalige technische Lösungen ohne Nachsteuerung. Das Ishikawa-Diagramm ergänzt PDCA gezielt dort, wo ein Problem mehrere mögliche Ursachen haben kann (Mensch, Prozess, Technik, Umfeld).',
+      merksatz: 'Kein ISO-Zertifikat, sondern ein schlanker, wiederkehrender Plan–Do–Check–Act-Kreislauf — bei Problemen ergänzt um Ishikawa-Ursachenanalyse.',
       svg: `<svg viewBox="0 0 700 620" xmlns="http://www.w3.org/2000/svg">
     <defs>
       <marker id="arrCyc" markerWidth="9" markerHeight="9" refX="4.5" refY="4.5" orient="auto">
@@ -32,8 +33,9 @@ export const chapter3: Chapter = {
       </marker>
     </defs>
     <circle cx="350" cy="310" r="72" fill="#1b1e2b" stroke="#eceef5" stroke-width="1.5" stroke-dasharray="3 3"/>
-    <text x="350" y="304" text-anchor="middle" font-size="12" font-weight="bold" fill="#eceef5">Kontinuierliche</text>
-    <text x="350" y="320" text-anchor="middle" font-size="12" font-weight="bold" fill="#eceef5">Qualitätssicherung</text>
+    <text x="350" y="300" text-anchor="middle" font-size="12" font-weight="bold" fill="#eceef5">Kontinuierliche</text>
+    <text x="350" y="316" text-anchor="middle" font-size="12" font-weight="bold" fill="#eceef5">Qualitätssicherung</text>
+    <text x="350" y="334" text-anchor="middle" font-size="10" fill="#9aa0b4">Ishikawa bei Problemen</text>
 
     <rect x="60" y="20" width="270" height="130" rx="10" fill="#241a30" stroke="#a78bfa" stroke-width="2"/>
     <text x="195" y="45" text-anchor="middle" font-size="13" font-weight="bold" fill="#a78bfa">PLAN</text>
@@ -50,10 +52,10 @@ export const chapter3: Chapter = {
 
     <rect x="370" y="470" width="270" height="130" rx="10" fill="#122a2b" stroke="#34d3c4" stroke-width="2"/>
     <text x="505" y="495" text-anchor="middle" font-size="13" font-weight="bold" fill="#34d3c4">CHECK</text>
-    <text x="385" y="518" font-size="10.5" fill="#eceef5">Team-Feedbackrunden (kurzfristig),</text>
-    <text x="385" y="534" font-size="10.5" fill="#eceef5">monatliche BSC-Auswertung,</text>
-    <text x="385" y="550" font-size="10.5" fill="#eceef5">digitales Kurz-Feedback über QR-</text>
-    <text x="385" y="566" font-size="10.5" fill="#eceef5">System (NPS je Segment).</text>
+    <text x="385" y="518" font-size="10.5" fill="#eceef5">Kurze Sterne-Bewertung über QR-App</text>
+    <text x="385" y="534" font-size="10.5" fill="#eceef5">nach jedem Besuch, Team-Feedback-</text>
+    <text x="385" y="550" font-size="10.5" fill="#eceef5">runden, monatliche BSC-Auswertung</text>
+    <text x="385" y="566" font-size="10.5" fill="#eceef5">(NPS je Segment).</text>
 
     <rect x="60" y="470" width="270" height="130" rx="10" fill="#2a1414" stroke="#f87171" stroke-width="2"/>
     <text x="195" y="495" text-anchor="middle" font-size="13" font-weight="bold" fill="#f87171">ACT</text>
@@ -76,17 +78,17 @@ export const chapter3: Chapter = {
       bullets: [
         'Gaming-Ambition erhöht Stromverbrauch vs. Effizienzanspruch/-20 %-Ziel',
         'Gegenmaßnahmen: effiziente Geräte, Kopplung an Reservierungssystem, Verbrauchstransparenz',
-        'Kein vollständiger Ausgleich – bewusste, dokumentierte Abwägung',
+        'Struktureller Vorteil gegenläufig: kein Küchenbetrieb, langlebige Spiele, Mehrweg = Basis-Energiebilanz bleibt gut',
         'Merksatz: Der Zielkonflikt wird gesteuert, nicht aufgelöst',
       ],
       exam: [
         'Der zusätzliche Stromverbrauch durch die Gaming-Ausstattung steht in einem echten Zielkonflikt zu unserem Kostensenkungsziel von zwanzig Prozent, den wir bewusst nicht wegdefinieren, sondern aktiv steuern.',
-        'Durch die Kopplung der Hardware an unser Reservierungssystem läuft die Technik nur in tatsächlich gebuchten Zeitfenstern, was den Mehrverbrauch begrenzt, ohne ihn vollständig aufzulösen.',
+        'Gleichzeitig haben wir als Bar ohne Küchenbetrieb und mit langlebigen Brettspielen statt Wegwerfprodukten eine strukturell gute Ausgangs-Energiebilanz — der Gaming-Mehrverbrauch verschlechtert sie, hebt sie aber nicht auf.',
       ],
       explain:
-        'Ein vollständiger Ausgleich ist für einen Kleinbetrieb nicht realistisch — das Konzept setzt bewusst auf dokumentierte Abwägung statt auf ein nicht haltbares Nachhaltigkeitsversprechen.',
-      merksatz: 'Der Zielkonflikt wird gesteuert (Slot-Kopplung, Transparenz), nicht wegdefiniert.',
-      svg: `<svg viewBox="0 0 700 460" xmlns="http://www.w3.org/2000/svg">
+        'Ein vollständiger Ausgleich ist für einen Kleinbetrieb nicht realistisch — das Konzept setzt bewusst auf dokumentierte Abwägung statt auf ein nicht haltbares Nachhaltigkeitsversprechen. Wichtig für die Prüfung: Der Zielkonflikt betrifft nur den Gaming-Mehrverbrauch, nicht den Betrieb insgesamt — ohne Küche und mit langlebigen Spielen startet Runde 2 von einer strukturell besseren Basis als ein klassisches Restaurant.',
+      merksatz: 'Der Zielkonflikt wird gesteuert (Slot-Kopplung, Transparenz), nicht wegdefiniert — und betrifft nur den Gaming-Mehrverbrauch, nicht die insgesamt gute Energiebilanz des Konzepts.',
+      svg: `<svg viewBox="0 0 700 560" xmlns="http://www.w3.org/2000/svg">
     <rect x="20" y="20" width="290" height="120" rx="10" fill="#2a1414" stroke="#f87171" stroke-width="2"/>
     <text x="165" y="48" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#f87171">GAMING-AMBITION</text>
     <text x="35" y="72" font-size="10.5" fill="#eceef5">Konsolen, Bildschirme, Sound-/</text>
@@ -124,6 +126,11 @@ export const chapter3: Chapter = {
     <text x="484" y="271" font-size="10.5" fill="#eceef5">je Modus, um Mehrverbrauch</text>
     <text x="484" y="287" font-size="10.5" fill="#eceef5">in der Kostenplanung sichtbar</text>
     <text x="484" y="303" font-size="10.5" fill="#eceef5">zu halten statt ihn zu verstecken.</text>
+
+    <rect x="15" y="450" width="670" height="90" rx="10" fill="#122a2b" stroke="#4ade80" stroke-width="2"/>
+    <text x="350" y="475" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#4ade80">GEGENLÄUFIGER STRUKTURVORTEIL — Basis-Energiebilanz bleibt gut</text>
+    <text x="350" y="498" text-anchor="middle" font-size="10.5" fill="#eceef5">Kein Küchenbetrieb (kein Ofen/keine Fritteuse) senkt den Grundverbrauch strukturell ·</text>
+    <text x="350" y="516" text-anchor="middle" font-size="10.5" fill="#eceef5">Mehrweg/Glasflaschen und langlebige Brettspiele statt Wegwerfprodukten = wenig Abfall</text>
   </svg>`,
     },
     {
@@ -133,17 +140,18 @@ export const chapter3: Chapter = {
       subtitle: 'Vier Anforderungen, die über eine klassische Kneipe hinausgehen.',
       bullets: [
         'Lärmschutz zwischen Bar- und Spielzone (akustisch, nicht nur räumlich)',
-        'Ergonomie, verpflichtende wiederkehrende Jugendschutzschulung',
-        'Mehrfachbelastung durch Doppelbetrieb – Playbooks entlasten',
-        'Merksatz: Alle vier Punkte sind aus dem Doppelbetrieb abgeleitet',
+        'Ergonomie: Sackkarren gegen Rückenbelastung, Sitz-/Stehmöglichkeiten, Hebehilfen',
+        'Jugendschutz-Schulung wiederkehrend + Deeskalationstraining für Konfliktfälle',
+        'Sicherheit: Schichtpläne mit Pausenregelung, Ersthelfer pro Schicht, Brandschutz bei Events',
+        'Merksatz: Alle Punkte sind aus dem Doppelbetrieb bzw. der Event-/Turnierlogik abgeleitet',
       ],
       exam: [
-        'Der Doppelbetrieb aus Bar und Spielzonenbetreuung erzeugt Arbeitsschutzanforderungen, die über eine klassische Kneipe hinausgehen, etwa akustische Lärmtrennung und eine verpflichtende Jugendschutzschulung.',
-        'Alle vier identifizierten Arbeitsschutzthemen lassen sich direkt auf unser Zwei-Rhythmen-Konzept zurückführen und sind damit konzeptspezifisch begründet.',
+        'Der Doppelbetrieb aus Bar und Spielzonenbetreuung erzeugt Arbeitsschutzanforderungen, die über eine klassische Kneipe hinausgehen, etwa akustische Lärmtrennung und Sackkarren gegen Rückenbelastung beim Auf-/Abbau von Turnierequipment.',
+        'Ergänzend sichern Schichtpläne mit Pausenregelung, ein Ersthelfer pro Schicht, Deeskalationstraining und Brandschutzvorkehrungen bei Events die Mehrfachbelastung durch den kombinierten Bar- und Spielbetrieb ab.',
       ],
       explain:
-        'Der Doppelbetrieb aus Bar und Spielzonenbetreuung erzeugt Anforderungen, die eine normale Kneipe nicht kennt — alle vier Felder hängen direkt mit dem Zwei-Rhythmen-Konzept zusammen.',
-      merksatz: 'Jede Arbeitsschutz-Anforderung lässt sich auf Mo–Mi/Do–So oder auf den Doppelbetrieb zurückführen.',
+        'Der Doppelbetrieb aus Bar und Spielzonenbetreuung erzeugt Anforderungen, die eine normale Kneipe nicht kennt — von akustischer Lärmtrennung bis zu Hebehilfen für Turnierequipment. Schichtpläne mit Pausenregelung, Ersthelfer und Deeskalationstraining fangen zusätzlich die Mehrfachbelastung und mögliche Konfliktsituationen im Publikumsverkehr ab.',
+      merksatz: 'Jede Arbeitsschutz-Anforderung lässt sich auf Mo–Mi/Do–So, den Doppelbetrieb oder die Event-/Turnierlogik zurückführen.',
       svg: `<svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg">
     <rect x="15" y="15" width="320" height="180" rx="10" fill="#122a2b" stroke="#34d3c4" stroke-width="2"/>
     <text x="175" y="42" text-anchor="middle" font-size="13" font-weight="bold" fill="#34d3c4">LÄRMSCHUTZ</text>
@@ -154,24 +162,24 @@ export const chapter3: Chapter = {
 
     <rect x="365" y="15" width="320" height="180" rx="10" fill="#3a2a12" stroke="#ffb020" stroke-width="2"/>
     <text x="525" y="42" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffb020">ERGONOMIE</text>
-    <text x="380" y="68" font-size="10.5" fill="#eceef5">Sitz-/Stehmöglichkeiten an der</text>
-    <text x="380" y="84" font-size="10.5" fill="#eceef5">Reservierungsstation, Hebehilfen für</text>
-    <text x="380" y="100" font-size="10.5" fill="#eceef5">wiederholten Auf-/Abbau von</text>
-    <text x="380" y="116" font-size="10.5" fill="#eceef5">Turnierequipment.</text>
+    <text x="380" y="68" font-size="10.5" fill="#eceef5">Sackkarren gegen Rückenbelastung</text>
+    <text x="380" y="84" font-size="10.5" fill="#eceef5">beim Auf-/Abbau von Turnierequipment,</text>
+    <text x="380" y="100" font-size="10.5" fill="#eceef5">Sitz-/Stehmöglichkeiten an der</text>
+    <text x="380" y="116" font-size="10.5" fill="#eceef5">Reservierungsstation.</text>
 
     <rect x="15" y="225" width="320" height="180" rx="10" fill="#2a1414" stroke="#f87171" stroke-width="2"/>
-    <text x="175" y="252" text-anchor="middle" font-size="13" font-weight="bold" fill="#f87171">JUGENDSCHUTZ-SCHULUNG</text>
-    <text x="30" y="278" font-size="10.5" fill="#eceef5">Pflichtbaustein, wiederkehrend statt</text>
-    <text x="30" y="294" font-size="10.5" fill="#eceef5">einmalig: Alterskontrollen &amp; Ausschank-</text>
-    <text x="30" y="310" font-size="10.5" fill="#eceef5">grenzen bei gemischtem Do–So-</text>
-    <text x="30" y="326" font-size="10.5" fill="#eceef5">Publikum (auch Minderjährige).</text>
+    <text x="175" y="252" text-anchor="middle" font-size="13" font-weight="bold" fill="#f87171">JUGENDSCHUTZ &amp; DEESKALATION</text>
+    <text x="30" y="278" font-size="10.5" fill="#eceef5">Wiederkehrende Jugendschutz-</text>
+    <text x="30" y="294" font-size="10.5" fill="#eceef5">Schulung: Alterskontrollen &amp; Ausschank-</text>
+    <text x="30" y="310" font-size="10.5" fill="#eceef5">grenzen bei gemischtem Publikum +</text>
+    <text x="30" y="326" font-size="10.5" fill="#eceef5">Deeskalationstraining für Konfliktfälle.</text>
 
     <rect x="365" y="225" width="320" height="180" rx="10" fill="#241a30" stroke="#a78bfa" stroke-width="2"/>
-    <text x="525" y="252" text-anchor="middle" font-size="13" font-weight="bold" fill="#a78bfa">MEHRFACHBELASTUNG</text>
-    <text x="380" y="278" font-size="10.5" fill="#eceef5">Parallele Verantwortung für Bar-</text>
-    <text x="380" y="294" font-size="10.5" fill="#eceef5">betrieb und Turniermoderation.</text>
-    <text x="380" y="310" font-size="10.5" fill="#eceef5">Playbooks senken hier nicht nur</text>
-    <text x="380" y="326" font-size="10.5" fill="#eceef5">Fehler, sondern auch Belastung.</text>
+    <text x="525" y="252" text-anchor="middle" font-size="13" font-weight="bold" fill="#a78bfa">SCHICHT &amp; SICHERHEIT</text>
+    <text x="380" y="278" font-size="10.5" fill="#eceef5">Schichtpläne mit Pausenregelung gegen</text>
+    <text x="380" y="294" font-size="10.5" fill="#eceef5">Mehrfachbelastung, Ersthelfer pro</text>
+    <text x="380" y="310" font-size="10.5" fill="#eceef5">Schicht, Brandschutz bei Events —</text>
+    <text x="380" y="326" font-size="10.5" fill="#eceef5">Playbooks senken zusätzlich Fehler.</text>
   </svg>`,
     },
     {
@@ -181,8 +189,8 @@ export const chapter3: Chapter = {
       subtitle: 'Vom Gast zur Schutzmaßnahme — entlang der digitalen Prozesse aus Kapitel 2.',
       bullets: [
         'QR-/Reservierungssystem verarbeiten personenbezogene Daten (DSGVO)',
-        'PCI-DSS-konformer Zahlungsdienstleister statt Eigenentwicklung',
-        'WLAN-Trennung Gäste-/Verwaltungsnetz',
+        'Datensparsamkeit, verschlüsselte Speicherung, klares Löschkonzept',
+        'PCI-DSS-konformer Zahlungsdienstleister statt Eigenentwicklung, WLAN-Trennung Gäste-/Verwaltungsnetz',
         'Merksatz: Keine Eigenentwicklung bei Daten/Zahlungen',
       ],
       exam: [
@@ -220,9 +228,9 @@ export const chapter3: Chapter = {
 
     <rect x="660" y="20" width="230" height="220" rx="10" fill="#2a1414" stroke="#f87171" stroke-width="2"/>
     <text x="775" y="48" text-anchor="middle" font-size="12" font-weight="bold" fill="#f87171">SCHUTZMASSNAHMEN</text>
-    <text x="675" y="75" font-size="10" fill="#eceef5">DSGVO-konforme Drittanbieter</text>
-    <text x="675" y="92" font-size="10" fill="#eceef5">statt Eigenentwicklung</text>
-    <text x="675" y="115" font-size="10" fill="#eceef5">Klare Löschfristen +</text>
+    <text x="675" y="75" font-size="10" fill="#eceef5">Datensparsamkeit + verschlüsselte</text>
+    <text x="675" y="92" font-size="10" fill="#eceef5">Speicherung statt Eigenentwicklung</text>
+    <text x="675" y="115" font-size="10" fill="#eceef5">Klares Löschkonzept +</text>
     <text x="675" y="132" font-size="10" fill="#eceef5">einfaches Verarbeitungsverzeichnis</text>
     <text x="675" y="155" font-size="10" fill="#eceef5">PCI-DSS-konformer</text>
     <text x="675" y="172" font-size="10" fill="#eceef5">Zahlungsdienstleister</text>

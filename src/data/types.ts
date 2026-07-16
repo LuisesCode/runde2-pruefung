@@ -7,6 +7,7 @@ export interface Diagram {
   exam: string[]
   explain: string
   merksatz: string
+  examTip?: string
   svg: string
 }
 

@@ -24,7 +24,7 @@ export default function Intro() {
           RUNDE <span className="intro__title-accent">2</span>
         </h1>
         <p className="intro__tagline">
-          Die Bar, in der Kneipenabend und Turnierabend sich die Woche teilen. 24 Diagramme, 6 Kapitel,
+          Die Bar, in der Kneipenabend und Spieleabend sich die Woche teilen. Diagramme zu allen Kapiteln,
           ein roter Faden — deine interaktive Prüfungsvorbereitung.
         </p>
 

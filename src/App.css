@@ -403,6 +403,19 @@
   color: var(--amber);
 }
 
+.exam-tip {
+  margin-top: 12px;
+  padding: 12px 16px;
+  background: var(--red-bg);
+  border-left: 3px solid var(--red);
+  border-radius: 6px;
+  font-size: 13.5px;
+  color: var(--text-dim);
+}
+.exam-tip b {
+  color: var(--red);
+}
+
 /* ---------- Cheat sheet ---------- */
 .cheatsheet {
   margin-top: 56px;

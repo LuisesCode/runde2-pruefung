@@ -14,37 +14,39 @@ export const chapter4: Chapter = {
       subtitle: 'Vier Risikofelder, verdichtet aus Kapitel 1–3.',
       bullets: [
         '4 Felder: Rechtlich, Wirtschaftlich, Operativ, Markt/Reputation',
-        'Neu ergänzt: unerprobte Lieferantenbeziehungen, Personalfluktuation',
-        'Alles aus Kapitel 1–3 systematisch verdichtet',
+        'Neu ergänzt: Nachahmungsrisiko (Konzept leicht kopierbar), Mindestlohnsteigerung 2026/2027',
+        'Rechtlich jetzt gelöst: Skill-Games-Regel statt Glücksspielrecht bei Turnieren',
         'Merksatz: Kein Risiko ist neu erfunden',
       ],
       exam: [
         'Unser Risikoregister bündelt systematisch vier Risikofelder, die größtenteils bereits in den vorherigen Kapiteln angelegt wurden.',
-        'Dieses Vorgehen zeigt, dass unser Risikomanagement konsistent auf der bisherigen Analyse aufbaut, statt Risiken isoliert neu zu erfinden.',
+        'Neu hinzugekommen ist das Nachahmungsrisiko aus der Branchenanalyse — leichte Kopierbarkeit ist laut Porter eine reale Bedrohung, der wir mit unserem Community-System aktiv begegnen.',
       ],
       explain:
-        'Alle vier Felder wurden bereits in Kapitel 1–3 einzeln angelegt — Kapitel 4 bündelt sie erstmals systematisch zu einem Risikoregister und ergänzt zwei neue, umsetzungsnahe Risiken.',
-      merksatz: 'Kein Risiko ist neu erfunden — alle sind Konsequenzen aus Kapitel 1–3.',
+        'Alle vier Felder wurden bereits in Kapitel 1–3 einzeln angelegt — Kapitel 4 bündelt sie erstmals systematisch zu einem Risikoregister. Neu ergänzt sind das Nachahmungsrisiko (aus der Five-Forces-Analyse) und die Mindestlohnsteigerung; das Glücksspielrecht bei Turnieren gilt durch die Skill-Games-Regel als weitgehend gelöst.',
+      merksatz: 'Kein Risiko ist neu erfunden — alle sind Konsequenzen aus Kapitel 1–3, ergänzt um das Nachahmungsrisiko aus der Branchenanalyse.',
       svg: `<svg viewBox="0 0 900 460" xmlns="http://www.w3.org/2000/svg">
     <rect x="15" y="15" width="430" height="200" rx="10" fill="#241a30" stroke="#a78bfa" stroke-width="2"/>
     <text x="230" y="42" text-anchor="middle" font-size="13" font-weight="bold" fill="#a78bfa">RECHTLICH</text>
-    <text x="30" y="68" font-size="10.5" fill="#eceef5">• Kindl-Vertragsausstieg (Fristen, Vertragsstrafen)</text>
-    <text x="30" y="88" font-size="10.5" fill="#eceef5">• Lizenzpflicht öffentliche Videospielwiedergabe</text>
-    <text x="30" y="108" font-size="10.5" fill="#eceef5">• Vergnügungssteuer/Konzession beim Fee-Modell</text>
+    <text x="30" y="68" font-size="10.5" fill="#eceef5">• Glücksspielrecht bei Turnieren — gelöst über</text>
+    <text x="30" y="84" font-size="10.5" fill="#eceef5">  Skill Games + Sachpreise statt Bargeld</text>
+    <text x="30" y="104" font-size="10.5" fill="#eceef5">• Lizenzpflicht öffentliche Videospielwiedergabe</text>
+    <text x="30" y="124" font-size="10.5" fill="#eceef5">• Kindl-Vertragsausstieg (Fristen, Vertragsstrafen)</text>
 
     <rect x="460" y="15" width="430" height="200" rx="10" fill="#3a2a12" stroke="#ffb020" stroke-width="2"/>
     <text x="675" y="42" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffb020">WIRTSCHAFTLICH</text>
-    <text x="475" y="68" font-size="10.5" fill="#eceef5">• Investition vs. Kostensenkung -20%</text>
-    <text x="475" y="88" font-size="10.5" fill="#eceef5">• Kannibalisierung Stammkunden beim Umbau</text>
-    <text x="475" y="108" font-size="10.5" fill="#eceef5">• Branchenweiter Nachfragerückgang</text>
-    <text x="475" y="128" font-size="10.5" fill="#eceef5">• Neu: unerprobte Lieferantenbeziehungen</text>
+    <text x="475" y="68" font-size="10.5" fill="#eceef5">• Nachahmungsrisiko: Konzept leicht kopierbar</text>
+    <text x="475" y="84" font-size="10.5" fill="#eceef5">  (siehe Porter) — Gegenmaßnahme: Community-System</text>
+    <text x="475" y="104" font-size="10.5" fill="#eceef5">• Kostendruck: Mindestlohn 2026/2027 + Investition</text>
+    <text x="475" y="120" font-size="10.5" fill="#eceef5">  vs. Kostensenkung −20%</text>
+    <text x="475" y="140" font-size="10.5" fill="#eceef5">• Kannibalisierung Stammkunden beim Umbau</text>
 
     <rect x="15" y="230" width="430" height="210" rx="10" fill="#122a2b" stroke="#34d3c4" stroke-width="2"/>
     <text x="230" y="257" text-anchor="middle" font-size="13" font-weight="bold" fill="#34d3c4">OPERATIV</text>
-    <text x="30" y="283" font-size="10.5" fill="#eceef5">• Kapazität/Koordination im Doppelbetrieb</text>
-    <text x="30" y="303" font-size="10.5" fill="#eceef5">• Ungelöster Energie-Zielkonflikt</text>
-    <text x="30" y="323" font-size="10.5" fill="#eceef5">• Datenschutz/IT-Sicherheit (QR-/Reservierungssystem)</text>
-    <text x="30" y="343" font-size="10.5" fill="#eceef5">• Neu: Personalfluktuation in Umstellungsphase</text>
+    <text x="30" y="283" font-size="10.5" fill="#eceef5">• Kapazität/Koordination im Doppelbetrieb,</text>
+    <text x="30" y="299" font-size="10.5" fill="#eceef5">  Personalfluktuation in Umstellungsphase</text>
+    <text x="30" y="319" font-size="10.5" fill="#eceef5">• Gesteuerter Energie-Zielkonflikt (Kap. 3)</text>
+    <text x="30" y="339" font-size="10.5" fill="#eceef5">• Datenschutz/IT-Sicherheit, Arbeitsunfälle</text>
 
     <rect x="460" y="230" width="430" height="210" rx="10" fill="#2a1414" stroke="#f87171" stroke-width="2"/>
     <text x="675" y="257" text-anchor="middle" font-size="13" font-weight="bold" fill="#f87171">MARKT/REPUTATION</text>
@@ -83,14 +85,14 @@ export const chapter4: Chapter = {
     <rect x="60" y="20" width="580" height="120" rx="10" fill="#241a30" stroke="#a78bfa" stroke-width="2.5"/>
     <text x="350" y="48" text-anchor="middle" font-size="13" font-weight="bold" fill="#a78bfa">NORMATIV</text>
     <text x="350" y="72" text-anchor="middle" font-size="10.5" fill="#eceef5">Jugendschutz &amp; Gleichwertigkeit als Leitplanke ·</text>
-    <text x="350" y="90" text-anchor="middle" font-size="10.5" fill="#eceef5">Ansprechperson Nachbarschaft ·</text>
+    <text x="350" y="90" text-anchor="middle" font-size="10.5" fill="#eceef5">Skill-Games-Prinzip statt Glücksspiel bei Turnieren ·</text>
     <text x="350" y="108" text-anchor="middle" font-size="10.5" fill="#eceef5">Lieferanten-Diversifizierung als Prinzip</text>
 
     <rect x="60" y="220" width="580" height="120" rx="10" fill="#3a2a12" stroke="#ffb020" stroke-width="2.5"/>
     <text x="350" y="248" text-anchor="middle" font-size="13" font-weight="bold" fill="#ffb020">STRATEGISCH</text>
-    <text x="350" y="272" text-anchor="middle" font-size="10.5" fill="#eceef5">Trennschärfe Mo–Mi/Do–So über KPIs überwachen ·</text>
-    <text x="350" y="290" text-anchor="middle" font-size="10.5" fill="#eceef5">Rechtliche Klärung vor Vollumsetzung ·</text>
-    <text x="350" y="308" text-anchor="middle" font-size="10.5" fill="#eceef5">Wettbewerbsmonitoring</text>
+    <text x="350" y="272" text-anchor="middle" font-size="10.5" fill="#eceef5">Wettbewerbsmonitoring gegen Nachahmung ·</text>
+    <text x="350" y="290" text-anchor="middle" font-size="10.5" fill="#eceef5">Trennschärfe Mo–Mi/Do–So über KPIs überwachen ·</text>
+    <text x="350" y="308" text-anchor="middle" font-size="10.5" fill="#eceef5">Rechtliche Klärung vor Vollumsetzung</text>
 
     <rect x="60" y="420" width="580" height="120" rx="10" fill="#122a2b" stroke="#34d3c4" stroke-width="2.5"/>
     <text x="350" y="448" text-anchor="middle" font-size="13" font-weight="bold" fill="#34d3c4">OPERATIV</text>
@@ -112,17 +114,18 @@ export const chapter4: Chapter = {
       subtitle: 'Eintrittswahrscheinlichkeit × Auswirkung — die vier kritischsten Risiken oben rechts.',
       bullets: [
         'Achsen: Eintrittswahrscheinlichkeit × Auswirkung',
-        '4 Risiken im Quadrant "sofort steuern": Recht, Kannibalisierung, Investition, Personal',
-        'Jugendschutz/Datenschutz: hohe Auswirkung, geringere Wahrscheinlichkeit → überwachen',
-        'Merksatz: Die vier priorisierten Risiken liegen konsequent oben rechts',
+        '2 Top-Risiken im Quadrant "sofort steuern": Nachahmung, Kostendruck — ergänzt um Kannibalisierung/Personalüberlastung im selben Feld',
+        'Jugendschutz/Glücksspielrecht (nach Mitigation)/Datenschutz: hohe Auswirkung, geringere Wahrscheinlichkeit → überwachen',
+        'Merksatz: Zwei Top-Risiken oben rechts, mit klaren Gegenmaßnahmen je Risiko',
       ],
       exam: [
-        "In unserer Risiko-Priorisierungsmatrix liegen vier Risiken konsequent im Quadranten 'sofort steuern': die rechtliche Doppelunsicherheit, die Kannibalisierung der Stammkundschaft, der Investitions-Kosten-Zielkonflikt und die Personalüberlastung.",
-        'Diese Priorisierung begründet, warum wir unsere begrenzten Managementressourcen zuerst auf genau diese vier Risiken konzentrieren.',
+        "In unserer Risiko-Priorisierungsmatrix liegen zwei Risiken als klare Top-Priorität im Quadranten 'sofort steuern': das Nachahmungsrisiko und der Kostendruck aus Mindestlohn und Energie — ergänzt um Kannibalisierung der Stammkundschaft und Personalüberlastung im selben Feld.",
+        'Für beide Top-Risiken haben wir konkrete Gegenmaßnahmen definiert: Nachahmung begegnen wir mit einem System aus Community, Events, Buchbarkeit und Spielevielfalt, das nicht einzeln kopierbar ist; Kostendruck mit Doppelerlös aus Getränken und Tischgebühr/Spielen sowie hoher Auslastung ohne Küche.',
       ],
       explain:
-        'Die vier in Kapitel 4c priorisierten Risiken liegen konsequent im Quadranten "sofort steuern" — die Matrix bestätigt visuell, warum genau diese vier zuerst behandelt werden.',
-      merksatz: 'Hohe Auswirkung + hohe Wahrscheinlichkeit = die vier priorisierten Risiken aus Kapitel 4c.',
+        'Nachahmungsrisiko und Kostendruck sind die zwei Risiken mit der höchsten Kombination aus Wahrscheinlichkeit und Auswirkung — sie bekommen deshalb explizite, im Diagramm benannte Gegenmaßnahmen. Kannibalisierung und Personalüberlastung liegen im selben Quadranten, sind aber Folgeeffekte, die durch die gleichen Maßnahmen mitgesteuert werden.',
+      merksatz:
+        'Sofort steuern: Nachahmung (→ Community-System) und Kostendruck (→ Doppelerlös + hohe Auslastung) — mit klaren, im Case benannten Gegenmaßnahmen.',
       svg: `<svg viewBox="0 0 640 620" xmlns="http://www.w3.org/2000/svg">
     <rect x="80" y="40" width="250" height="250" fill="#241a30" opacity="0.55"/>
     <rect x="330" y="40" width="250" height="250" fill="#2a1414" opacity="0.55"/>
@@ -139,15 +142,17 @@ export const chapter4: Chapter = {
     <text x="330" y="580" text-anchor="middle" font-size="13" fill="#9aa0b4">Eintrittswahrscheinlichkeit →</text>
     <text x="30" y="290" text-anchor="middle" font-size="13" fill="#9aa0b4" transform="rotate(-90 30 290)">Auswirkung →</text>
 
-    <circle cx="490" cy="90" r="8" fill="#f87171"/><text x="356" y="85" font-size="10.5" fill="#eceef5">Rechtl. Doppelunsicherheit</text>
-    <circle cx="500" cy="140" r="8" fill="#f87171"/><text x="356" y="145" font-size="10.5" fill="#eceef5">Kannibalisierung Stammkunden</text>
-    <circle cx="460" cy="180" r="8" fill="#f87171"/><text x="356" y="196" font-size="10.5" fill="#eceef5">Investition vs. −20% Kostenziel</text>
-    <circle cx="510" cy="215" r="8" fill="#f87171"/><text x="356" y="228" font-size="10.5" fill="#eceef5">Personalüberlastung</text>
+    <circle cx="490" cy="90" r="10" fill="#f87171"/><text x="356" y="80" font-size="11" font-weight="bold" fill="#eceef5">Nachahmungsrisiko (strategisch)</text>
+    <circle cx="500" cy="140" r="10" fill="#f87171"/><text x="356" y="150" font-size="11" font-weight="bold" fill="#eceef5">Kostendruck (Mindestlohn, Energie)</text>
+    <circle cx="460" cy="185" r="6" fill="#fca5a5"/><text x="356" y="196" font-size="10" fill="#9aa0b4">Kannibalisierung Stammkunden</text>
+    <circle cx="510" cy="220" r="6" fill="#fca5a5"/><text x="356" y="230" font-size="10" fill="#9aa0b4">Personalüberlastung</text>
 
     <circle cx="150" cy="90" r="7" fill="#a78bfa"/><text x="90" y="85" font-size="10.5" fill="#eceef5">Jugendschutzverstoß</text>
-    <circle cx="185" cy="150" r="7" fill="#a78bfa"/><text x="90" y="145" font-size="10.5" fill="#eceef5">Datenschutz/IT</text>
+    <circle cx="175" cy="135" r="7" fill="#a78bfa"/><text x="90" y="130" font-size="10.5" fill="#eceef5">Glücksspielrecht (nach Mitigation)</text>
+    <circle cx="185" cy="180" r="7" fill="#a78bfa"/><text x="90" y="175" font-size="10.5" fill="#eceef5">Datenschutzvorfall</text>
 
     <circle cx="330" cy="290" r="7" fill="#eceef5"/><text x="342" y="285" font-size="10.5" fill="#eceef5">Citywide-Wettbewerb</text>
+    <circle cx="140" cy="480" r="6" fill="#7d8296"/><text x="88" y="500" font-size="10" fill="#9aa0b4">Arbeitsunfälle</text>
 
     <circle cx="470" cy="420" r="7" fill="#ffb020"/><text x="356" y="440" font-size="10.5" fill="#eceef5">Energie-Zielkonflikt</text>
   </svg>`,
@@ -155,22 +160,23 @@ export const chapter4: Chapter = {
     {
       id: 'd16',
       number: 16,
-      title: 'Compliance-Konzept',
-      subtitle: 'Fünf schlanke Bausteine statt Regelwerk ohne Träger.',
+      title: 'Compliance & Business Continuity',
+      subtitle: 'Sechs schlanke Bausteine statt Regelwerk ohne Träger — inklusive Ausfallsicherheit.',
       bullets: [
         'Checklisten (Jugendschutz, Turnierfairness) statt Regelwerk',
         'Vier-Augen-Prinzip bei Investitionen',
         'Kurzschulungen, Feedbackkanal, feste Verantwortlichkeiten',
+        'Neu: Business Continuity — kein Getränke-Exklusivvertrag, Backup-Reservierungsliste, Springer-Pool',
         'Merksatz: Jede Regel braucht einen benannten Träger',
       ],
       exam: [
-        'Unser Compliance-Konzept basiert auf fünf schlanken, praktikablen Bausteinen statt einem bürokratischen Regelwerk, wobei jeder Baustein einer klar benannten Person zugeordnet ist.',
-        'Ohne einen benannten Verantwortlichen bliebe jede Regel nur Papier – deshalb verknüpfen wir Compliance direkt mit unserer Governance-Struktur.',
+        'Unser Compliance-Konzept basiert auf sechs schlanken, praktikablen Bausteinen statt einem bürokratischen Regelwerk, wobei jeder Baustein einer klar benannten Person zugeordnet ist.',
+        'Business Continuity ergänzt das um Ausfallsicherheit: Ohne Getränke-Exklusivvertrag sind wir resilient bei Lieferengpässen, eine manuelle Reservierungsliste und ein Springer-Pool fangen System- bzw. Personalausfälle auf.',
       ],
       explain:
-        'Kein Baustein funktioniert isoliert: Checklisten brauchen feste Rollen, die sie kontrollieren; der Feedbackkanal braucht Schulungen, damit Mitarbeitende wissen, was meldenswert ist.',
-      merksatz: 'Jede Regel braucht einen benannten Träger — sonst bleibt Compliance Papier.',
-      svg: `<svg viewBox="0 0 760 620" xmlns="http://www.w3.org/2000/svg">
+        'Kein Baustein funktioniert isoliert: Checklisten brauchen feste Rollen, die sie kontrollieren; der Feedbackkanal braucht Schulungen, damit Mitarbeitende wissen, was meldenswert ist. Business Continuity stellt sicher, dass der Betrieb auch bei Liefer-, System- oder Personalausfällen weiterläuft, statt nur auf dem Papier zu funktionieren.',
+      merksatz: 'Jede Regel braucht einen benannten Träger — und ein Backup-Plan, falls Technik, Lieferant oder Personal ausfallen.',
+      svg: `<svg viewBox="0 0 760 660" xmlns="http://www.w3.org/2000/svg">
     <defs>
       <marker id="arrIn2" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
         <path d="M0,0 L8,4 L0,8 z" fill="#5a6079"/>
@@ -215,6 +221,13 @@ export const chapter4: Chapter = {
     <text x="122" y="187" text-anchor="middle" font-size="10" fill="#eceef5">verantwortung im</text>
     <text x="122" y="202" text-anchor="middle" font-size="10" fill="#eceef5">Inhaberteam benannt</text>
     <line x1="230" y1="200" x2="310" y2="280" stroke="#5a6079" stroke-width="1.5" marker-end="url(#arrIn2)"/>
+
+    <rect x="270" y="520" width="220" height="100" rx="10" fill="#122a2b" stroke="#34d3c4" stroke-width="2"/>
+    <text x="380" y="544" text-anchor="middle" font-size="11" font-weight="bold" fill="#34d3c4">BUSINESS CONTINUITY</text>
+    <text x="380" y="564" text-anchor="middle" font-size="10" fill="#eceef5">Kein Getränke-Exklusivvertrag,</text>
+    <text x="380" y="580" text-anchor="middle" font-size="10" fill="#eceef5">Backup-Reservierungsliste bei</text>
+    <text x="380" y="596" text-anchor="middle" font-size="10" fill="#eceef5">Systemausfall, Springer-Pool</text>
+    <line x1="380" y1="395" x2="380" y2="518" stroke="#5a6079" stroke-width="1.5" marker-end="url(#arrIn2)"/>
   </svg>`,
     },
   ],
